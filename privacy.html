@@ -1,135 +1,789 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ponte · Privacy Policy</title><style>:root {
-  color-scheme: light dark; --paper:#f8f4eb; --surface:#fffdf9; --ink:#192538;
-  --muted:#4e5864; --line:#ded5c4; --gold:#785016; --gold-soft:#f5e8ce;
-  --hero:#13223a; --hero-ink:#fff5e3; --hero-muted:#eadbc4; --hero-gold:#ebca8b;
-  --shadow:0 12px 30px #23334812;
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ponte Privacy Policy: Data Not Collected, 100% offline Italian reading and audio on iPhone, Apple StoreKit purchases, and local data deletion.">
+<link rel="canonical" href="https://flobestin-code.github.io/ponte/privacy.html">
+<title>Ponte — Privacy Policy</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #f8f4eb;
+  --surface: #fffdf9;
+  --surface-glass: rgba(255, 253, 249, 0.90);
+  --border: #e6dcc8;
+  --ink: #192538;
+  --muted: #5a6475;
+  --hero: #13223a;
+  --hero-2: #1c3154;
+  --hero-ink: #fff6e6;
+  --hero-muted: #e2d3ba;
+  --gold: #a87624;
+  --gold-bright: #ebca8b;
+  --gold-soft: rgba(182, 135, 63, 0.14);
+  --ok-bg: rgba(22, 138, 86, 0.11);
+  --ok-ink: #126b42;
+  --shadow: 0 12px 32px rgba(19, 34, 58, 0.08);
 }
-@media (prefers-color-scheme:dark) {
- :root{--paper:#0e1726;--surface:#172237;--ink:#f4eadb;--muted:#d0c4b5;
- --line:#334052;--gold:#ffda99;--gold-soft:#253752;--shadow:0 12px 32px #0003}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1726;
+    --surface: #162236;
+    --surface-glass: rgba(22, 34, 54, 0.90);
+    --border: #263652;
+    --ink: #f4eadb;
+    --muted: #b6bfd0;
+    --hero: #0c1524;
+    --hero-2: #172947;
+    --gold: #ebca8b;
+    --gold-soft: rgba(235, 202, 139, 0.14);
+    --ok-bg: rgba(52, 211, 153, 0.14);
+    --ok-ink: #6ee7b7;
+    --shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+  }
 }
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,sans-serif}
-h1,h2,h3,p{margin:0}
-h1,h2{font:600 clamp(2.2rem,4.6vw,4.2rem)/1.06 Georgia,serif;text-wrap:balance}
-h3{font-size:1.12rem;line-height:1.32}
-a{color:var(--gold);overflow-wrap:anywhere}
-a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 4px 16px #13223a12}
-.bar{margin:auto;max-width:76rem;padding:.7rem clamp(1rem,4vw,2.5rem);display:flex;align-items:center;justify-content:space-between;gap:.55rem 1rem;flex-wrap:wrap}
-.brand{font:600 1.65rem/1 Georgia,serif;text-decoration:none;color:var(--ink)}
-nav{display:flex;align-items:center;gap:.22rem;flex-wrap:wrap}
-nav a,.hero-links a{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:.32rem .73rem;border-radius:99px;text-decoration:none;font-size:.88rem;font-weight:650}
-nav a:hover,nav a:focus-visible{background:var(--gold-soft)}
-main{max-width:76rem;margin:auto;padding:clamp(.65rem,3vw,2.5rem) clamp(.75rem,4vw,2.5rem) 4rem}
-.locale{scroll-margin:130px;margin-bottom:2.5rem}
-@supports selector(body:has(.locale:target)) {
- body:not(:has(.locale:target)) .locale:not(#ru),body:has(.locale:target) .locale:not(:target){display:none}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
 }
-.hero{padding:clamp(1.35rem,5vw,4.5rem);border-radius:1.55rem;background:radial-gradient(ellipse at 91% 9%,#b6873f38,transparent 58%),linear-gradient(145deg,#172947,var(--hero));color:var(--hero-ink);box-shadow:var(--shadow);overflow:hidden}
-.hero .eyebrow{margin-bottom:.9rem;color:var(--hero-gold);font-size:.77rem;letter-spacing:.24em;text-transform:uppercase;font-weight:750}
-.hero p:not(.eyebrow){color:var(--hero-muted);margin-top:1rem;max-width:68ch}
-.hero-links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.45rem}
-.hero-links a{color:var(--hero-ink);border:1px solid #f3d9a475}
-.hero-links .primary{background:var(--hero-gold);color:#182238;border-color:transparent}
-.guide,.policy-list{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem;list-style:none;padding:0;margin:1.2rem 0}
-.card{grid-column:span 6;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,1.55rem);box-shadow:var(--shadow)}
-.guide .quick{grid-column:span 4}
-.card header{display:flex;align-items:flex-start;gap:.65rem}
-.num{display:inline-grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--gold-soft);color:var(--gold);font-size:.83rem;font-weight:800}
-.card p,.contact p,.detail p{margin-top:.65rem;color:var(--muted)}
-.card header h3{margin-top:.26rem}
-.policy-list .card{grid-column:span 6}
-.contact,.detail{border:1px solid var(--line);border-radius:1rem;background:var(--surface);padding:clamp(1.1rem,4vw,2.1rem);margin:1rem 0}
-.contact .link{display:inline-flex;align-items:center;min-height:44px;padding-right:1rem;font-weight:700}
-.legal{margin-top:1.15rem;display:flex;gap:.4rem 1rem;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
-@media(max-width:730px){.guide .card,.policy-list .card{grid-column:span 12}.bar{justify-content:flex-start}.top .brand{width:100%}}
-@media(max-width:420px){nav a{padding:.2rem .48rem}.locale{scroll-margin:150px}.hero h1{overflow-wrap:anywhere}}
-body:not(:has(.locale:target)) nav a[href="#ru"],body:has(#ru:target) nav a[href="#ru"],body:has(#uk:target) nav a[href="#uk"],body:has(#en:target) nav a[href="#en"],body:has(#es:target) nav a[href="#es"],body:has(#de:target) nav a[href="#de"],body:has(#fr:target) nav a[href="#fr"],body:has(#it:target) nav a[href="#it"]{background:var(--gold-soft);color:var(--gold);box-shadow:inset 0 0 0 1px var(--line)}
-</style></head><body><header class="top"><div class="bar"><a class="brand" href="./">Ponte</a><nav aria-label="Languages"><a href="#ru" lang="ru">Русский</a><a href="#uk" lang="uk">Українська</a><a href="#en" lang="en">English</a><a href="#es" lang="es">Español</a><a href="#de" lang="de">Deutsch</a><a href="#fr" lang="fr">Français</a><a href="#it" lang="it">Italiano</a></nav></div></header><main>
-<section class="locale" id="ru" lang="ru">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Политика конфиденциальности</h1><p>Какие данные остаются на iPhone, что обрабатывает Apple и как удалить свой прогресс.</p><div class="hero-links"><a class="primary" href="./#ru">Поддержка</a><a href="mailto:solano@tuta.io">Связь</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Сфера действия и аккаунт</h3></header><p>Ponte не создаёт аккаунт и не запрашивает имя, почту или телефон для входа. Политика описывает приложение Ponte для iPhone и обращение за помощью через этот сайт.</p></li>
-<li class="card"><header><h3>Данные на iPhone</h3></header><p>Прогресс чтения, слова, черновики и настройки хранятся на iPhone. Ponte не отправляет их разработчику, не синхронизирует через iCloud и не гарантирует восстановление из резервной копии. Например, приложение сохраняет позиции чтения и прослушивания, чтобы продолжить с того же места, и отметки по словам и заданиям, чтобы показать прогресс.</p></li>
-<li class="card"><header><h3>Покупки через Apple</h3></header><p>Покупку и восстановление обрабатывает Apple через App Store. Приложение не видит номер карты. Книги можно читать и слушать без интернета. Ponte получает от App Store статус покупки, чтобы открыть доступ.</p></li>
-<li class="card"><header><h3>Напоминания</h3></header><p>Напоминание о чтении по умолчанию выключено. Если включить его, это будет местное уведомление на iPhone. Списка рассылки нет. Напоминание можно отключить в Ponte или запретить уведомления Ponte в настройках iPhone.</p></li>
-<li class="card"><header><h3>Геопозиция</h3></header><p>Ponte не запрашивает геопозицию. Небо меняется по часам iPhone; дождь и снег можно включить вручную без интернета.</p></li>
-<li class="card"><header><h3>Реклама и аналитика</h3></header><p>В приложении нет рекламы, сторонней аналитики и сбора данных для отслеживания. Ponte не обращается к микрофону и не записывает ваш голос. Озвучка синтезирована заранее и входит в приложение: Ponte не отправляет ваши данные или записи в Microsoft Azure. Озвучка синтезирована заранее голосом Isabella Dragon HD (Microsoft Azure Speech, платный уровень Standard S0).</p></li>
-<li class="card"><header><h3>Хранение и удаление</h3></header><p>Ponte хранит локальные данные, пока они нужны для продолжения работы. Чтобы удалить прогресс, сохранённые слова, черновики, позиции и настройки чтения, выберите «Начать заново» в настройках Ponte и подтвердите действие средствами iPhone. Сброс не удаляет покупку у Apple и не затрагивает системные резервные копии.</p></li>
-<li class="card"><header><h3>Сайт и письма в поддержку</h3></header><p>Эти страницы размещены на GitHub Pages; сервис обрабатывает обращения к сайту. Если вы пишете в поддержку, мы получаем ваш адрес и то, что вы прислали, чтобы ответить на обращение. Запросить удаление переписки у нас можно по адресу ниже. Письма поддержки хранятся столько, сколько нужно для обработки обращения и выполнения применимых обязательств.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Связь</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#ru">Поддержка</a><a href="privacy.html#ru">Политика конфиденциальности</a><a href="terms.html#ru">Условия использования и сведения об озвучке</a></div></footer>
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 30;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  background: var(--surface-glass);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  max-width: 960px; margin: 0 auto; padding: 11px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+  justify-content: space-between;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font: 700 20px/1 Georgia, "Times New Roman", serif;
+  letter-spacing: -0.01em; color: var(--ink);
+}
+.brand:hover { text-decoration: none; }
+.ponte-icon { display: block; flex-shrink: 0; border-radius: 10px; box-shadow: 0 3px 10px rgba(19,34,58,.22); }
+.top-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; }
+.pill-link {
+  padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--ink);
+}
+.pill-link:hover, .pill-link.active { border-color: var(--gold); color: var(--gold); text-decoration: none; }
+.langbar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.langbar a {
+  padding: 4px 9px; border-radius: 8px; font-size: 13px; font-weight: 650;
+  color: var(--muted); transition: background .15s, color .15s;
+}
+.langbar a:hover { background: var(--gold-soft); color: var(--gold); text-decoration: none; }
+.langbar a.active { background: var(--hero); color: var(--gold-bright); }
+@media (prefers-color-scheme: dark) {
+  .langbar a.active { background: var(--gold-bright); color: #13223a; }
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 26px 20px 72px; }
+.locale { display: none; }
+.locale.active { display: block; }
+/* No-JS fallback */
+html.no-js .locale:first-of-type { display: block; }
+html.no-js .locale:target { display: block; }
+.hero {
+  padding: clamp(24px, 4vw, 40px);
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 92% 10%, rgba(235, 202, 139, 0.22), transparent 55%),
+              linear-gradient(145deg, var(--hero-2), var(--hero));
+  color: var(--hero-ink);
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+.hero-top { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+.hero .ponte-icon { width: 60px; height: 60px; border-radius: 15px; }
+.hero .eyebrow {
+  margin: 0 0 6px; color: var(--gold-bright); font-size: 12px;
+  letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700;
+}
+.hero h1 {
+  margin: 0 0 8px; font: 600 clamp(26px, 3.8vw, 38px)/1.12 Georgia, "Times New Roman", serif;
+  color: var(--hero-ink);
+}
+.hero p.lead { margin: 0; color: var(--hero-muted); font-size: 16.5px; max-width: 64ch; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.badge {
+  display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 600;
+  background: rgba(235, 202, 139, 0.16); color: var(--gold-bright);
+  border: 1px solid rgba(235, 202, 139, 0.28);
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.btn-primary {
+  display: inline-flex; align-items: center; padding: 9px 18px; border-radius: 999px;
+  background: var(--gold-bright); color: #13223a; font-weight: 700; font-size: 14px;
+}
+.btn-primary:hover { text-decoration: none; filter: brightness(1.05); }
+.btn-ghost {
+  display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 999px;
+  border: 1px solid rgba(235, 202, 139, 0.45); color: var(--hero-ink); font-weight: 600; font-size: 14px;
+}
+.btn-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.08); }
+.summary-box {
+  background: var(--surface); border: 1px solid var(--border);
+  border-left: 4px solid var(--gold); border-radius: 16px;
+  padding: 18px 22px; margin-bottom: 22px; box-shadow: var(--shadow);
+}
+.summary-box p { margin: 0; }
+.toc {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 16px 20px; margin-bottom: 24px;
+}
+.toc-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin: 0 0 10px; }
+.toc-links { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 14.5px; font-weight: 600; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+  padding: 24px 26px; margin-bottom: 20px; box-shadow: var(--shadow);
+}
+.card h2 {
+  margin: 0 0 14px; font: 600 22px/1.25 Georgia, "Times New Roman", serif;
+  display: flex; align-items: center; gap: 10px;
+}
+.num {
+  display: inline-grid; place-items: center; flex: none;
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--gold-soft); color: var(--gold);
+  font: 700 13px/1 -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.card h3 { margin: 18px 0 6px; font-size: 17px; color: var(--ink); }
+.card p { margin: 0 0 12px; }
+.card p:last-child { margin-bottom: 0; }
+.card ul, .card ol { margin: 0 0 12px; padding-left: 22px; }
+.card li { margin: 6px 0; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 12px; }
+.mini-card {
+  background: var(--paper); border: 1px solid var(--border); border-radius: 14px;
+  padding: 15px 17px;
+}
+.mini-card h3 { margin: 0 0 6px; font-size: 16px; }
+.mini-card p { margin: 0; font-size: 15px; color: var(--muted); }
+.note {
+  background: var(--gold-soft); border-radius: 12px; padding: 12px 15px;
+  font-size: 14.5px; margin-top: 12px;
+}
+.ok-pill {
+  display: inline-block; padding: 4px 11px; border-radius: 999px;
+  background: var(--ok-bg); color: var(--ok-ink); font-size: 13px; font-weight: 700;
+  margin-bottom: 10px;
+}
+details { border-top: 1px solid var(--border); padding: 12px 0; }
+details:last-of-type { border-bottom: 1px solid var(--border); }
+summary { cursor: pointer; font-weight: 650; font-size: 16px; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 20px; color: var(--gold); font-weight: 400; flex-shrink: 0; }
+details[open] summary::after { content: "−"; }
+details p { margin: 10px 0 2px; color: var(--muted); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em; background: var(--gold-soft); padding: 2px 6px; border-radius: 6px;
+}
+.site-footer {
+  margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  font-size: 14px; color: var(--muted);
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; }
+@media (max-width: 640px) {
+  .card { padding: 20px 18px; }
+  .topbar-inner { padding: 10px 14px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./" data-page-link="./"><svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg><span>Ponte</span></a>
+    <div class="top-links">
+      <a class="pill-link" href="./#en" data-page-link="./">Support</a>
+      <a class="pill-link active" href="privacy.html#en" data-page-link="privacy.html">Privacy</a>
+      <a class="pill-link" href="terms.html#en" data-page-link="terms.html">Terms</a>
+    </div>
+    <nav class="langbar" aria-label="Language">
+      <a href="#en" data-lang="en">EN</a>
+      <a href="#ru" data-lang="ru">RU</a>
+      <a href="#uk" data-lang="uk">UK</a>
+      <a href="#es" data-lang="es">ES</a>
+      <a href="#de" data-lang="de">DE</a>
+      <a href="#fr" data-lang="fr">FR</a>
+      <a href="#it" data-lang="it">IT</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="locale" id="en" lang="en" data-title="Ponte — Privacy Policy">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Privacy Policy</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte is built for offline Italian reading on your iPhone. We collect no personal data, run no analytics or ads, and never track you.</p>
+    <div class="badges"><span class="badge">Data Not Collected</span><span class="badge">100% Offline Reading & Audio</span><span class="badge">Effective: December 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#en">Support & Guide</a>
+      <a class="btn-ghost" href="terms.html#en">Terms & Narration Credits</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy: Data Not Collected</span>
+    <p><strong>Plain-language summary:</strong> Your reading progress, saved words, letter drafts, bookmarks, and preferences stay strictly on your iPhone. Ponte has no user accounts, no developer servers, no ads, no third-party analytics, and no tracking.</p>
+  </div>
+
+  <section class="card" id="en-p1">
+    <h2><span class="num">1</span>Who Is Responsible & Scope</h2>
+    <p>This Privacy Policy applies to the Ponte iOS app (<code>com.ponteitaliano.app</code>) and this support website. For privacy questions or deletion requests regarding support emails, contact <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="en-p2">
+    <h2><span class="num">2</span>Data We Collect — None</h2>
+    <p>Under Apple App Store Privacy definitions, Ponte is a <strong>Data Not Collected</strong> application. The app contains no advertising SDKs, no third-party analytics, no Firebase or CloudKit sync, and no tracking (<code>ATTrackingManager</code> is not used).</p>
+  </section>
+  <section class="card" id="en-p3">
+    <h2><span class="num">3</span>What Stays Locally on Your iPhone</h2>
+    <p>Ponte stores your reading progress, saved words, practice letter drafts, bookmarks, reading preferences, and optional reminder settings solely in local app files and iOS <code>UserDefaults</code> on your device. This data is never uploaded to developer servers.</p>
+  </section>
+  <section class="card" id="en-p4">
+    <h2><span class="num">4</span>Purchases & Family Sharing (Apple StoreKit)</h2>
+    <p>Full Access (<code>com.ponteitaliano.full</code>) is a one-time non-consumable purchase processed entirely by Apple through StoreKit. Apple handles payment, Family Sharing, restoration, and refunds under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. Ponte only reads Apple-verified purchase status on-device and never sees your payment card or Apple Account credentials.</p>
+  </section>
+  <section class="card" id="en-p5">
+    <h2><span class="num">5</span>Audio Narration & Offline Processing</h2>
+    <p>All 30 books and short texts include Italian narration synthesized in advance using Isabella Dragon HD (Microsoft Azure Speech, paid Standard S0 tier) and bundled inside the app. Ponte does not access your microphone, does not record your voice, and sends no data to Microsoft Azure.</p>
+  </section>
+  <section class="card" id="en-p6">
+    <h2><span class="num">6</span>Reading Reminders, Location & Biometrics</h2>
+    <p><strong>Reminders:</strong> The daily reading reminder is off by default; when enabled, it is scheduled strictly as a local iOS notification (no push server or mailing list). <strong>Location:</strong> Ponte does not request location; the sky follows your iPhone’s clock and optional rain/snow effects run offline. <strong>Biometrics / Passcode:</strong> When you choose <em>Settings → Start Over</em>, iOS <code>LocalAuthentication</code> verifies Face ID, Touch ID, or your device passcode and returns only a yes/no result to Ponte.</p>
+  </section>
+  <section class="card" id="en-p7">
+    <h2><span class="num">7</span>Crash Reports & External Links</h2>
+    <p>Ponte does not collect crash telemetry itself. Apple may provide anonymized crash reports only if you enabled “Share with App Developers” in iOS Settings. Optional links in Settings (Support, Privacy Policy, Terms, or external informational pages) open in Safari under those websites’ own policies.</p>
+  </section>
+  <section class="card" id="en-p8">
+    <h2><span class="num">8</span>Retention & Deletion</h2>
+    <p>Local data remains on your iPhone until you erase it or uninstall Ponte. To erase all reading progress, saved words, drafts, bookmarks, and the reading reminder on your device, open <em>Settings → Start Over</em> and confirm with Face ID, Touch ID, or your passcode. This does not delete your App Store purchase or alter existing iOS device backups.</p>
+  </section>
+  <section class="card" id="en-p9">
+    <h2><span class="num">9</span>Children’s Privacy & Your Rights</h2>
+    <p>Ponte is designed for adults learning Italian and does not knowingly collect personal information from anyone, including children. Because we collect no personal data inside the app, there is no developer-held profile to export or sell (GDPR, UK GDPR, CCPA). For any support emails you send us, you may request access or deletion at any time.</p>
+  </section>
+  <section class="card" id="en-p10">
+    <h2><span class="num">10</span>Website Hosting, Support Emails & Changes</h2>
+    <p>This site is hosted on GitHub Pages, which processes standard web requests to serve pages. If you email <a href="mailto:solano@tuta.io">solano@tuta.io</a>, we use your email address and message only to reply and retain correspondence only as long as needed to resolve your request. We may update this policy if app features change; the latest version is always published here.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#en">Support</a>
+      <a href="privacy.html#en">Privacy Policy</a>
+      <a href="terms.html#en">Terms & Narration Credits</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-<section class="locale" id="uk" lang="uk">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Політика конфіденційності</h1><p>Які дані залишаються на iPhone, що обробляє Apple і як видалити свій прогрес.</p><div class="hero-links"><a class="primary" href="./#uk">Підтримка</a><a href="mailto:solano@tuta.io">Зв’язок</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Сфера дії та обліковий запис</h3></header><p>Ponte не створює облікового запису й не просить ім’я, пошту або телефон для входу. Політика описує застосунок Ponte для iPhone та звернення по допомогу через цей сайт.</p></li>
-<li class="card"><header><h3>Дані на iPhone</h3></header><p>Прогрес читання, слова, чернетки й налаштування зберігаються на iPhone. Ponte не надсилає їх розробнику, не синхронізує через iCloud і не гарантує відновлення з резервної копії. Наприклад, застосунок зберігає місце читання й прослуховування, щоб продовжити звідти, а також позначки слів і завдань, щоб показувати прогрес.</p></li>
-<li class="card"><header><h3>Покупки через Apple</h3></header><p>Покупку й відновлення обробляє Apple через App Store. Застосунок не бачить номера картки. Книжки можна читати й слухати без інтернету. Ponte отримує від App Store статус покупки, щоб відкрити доступ.</p></li>
-<li class="card"><header><h3>Нагадування</h3></header><p>Нагадування про читання спочатку вимкнене. Якщо його ввімкнути, це буде локальне сповіщення на iPhone. Списку розсилки немає. Нагадування можна вимкнути в Ponte або заборонити сповіщення Ponte в налаштуваннях iPhone.</p></li>
-<li class="card"><header><h3>Геопозиція</h3></header><p>Ponte не запитує геопозицію. Небо змінюється за годинником iPhone; дощ і сніг можна ввімкнути вручну без інтернету.</p></li>
-<li class="card"><header><h3>Реклама й аналітика</h3></header><p>У застосунку немає реклами, сторонньої аналітики й збирання даних для відстеження. Ponte не звертається до мікрофона й не записує ваш голос. Озвучення синтезовано заздалегідь і вбудовано в застосунок: Ponte не надсилає ваші дані чи записи до Microsoft Azure. Озвучення синтезовано заздалегідь голосом Isabella Dragon HD (Microsoft Azure Speech, платний рівень Standard S0).</p></li>
-<li class="card"><header><h3>Зберігання й видалення</h3></header><p>Ponte зберігає локальні дані, доки вони потрібні для продовження роботи. Щоб видалити прогрес, збережені слова, чернетки, позиції та налаштування читання, виберіть «Почати заново» в налаштуваннях Ponte й підтвердьте дію засобами iPhone. Скидання не видаляє покупку в Apple і не зачіпає системних резервних копій.</p></li>
-<li class="card"><header><h3>Сайт і листи до підтримки</h3></header><p>Ці сторінки розміщені на GitHub Pages; сервіс обробляє запити до сайту. Якщо ви пишете до підтримки, ми отримуємо вашу адресу й надіслані матеріали, щоб відповісти на звернення. За адресою нижче можна попросити нас видалити листування. Листи підтримки зберігаються стільки, скільки потрібно для опрацювання звернення й виконання застосовних зобов’язань.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Зв’язок</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#uk">Підтримка</a><a href="privacy.html#uk">Політика конфіденційності</a><a href="terms.html#uk">Умови використання й відомості про озвучення</a></div></footer>
+
+<section class="locale" id="ru" lang="ru" data-title="Ponte — Политика конфиденциальности">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Политика конфиденциальности</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte создано для офлайн-чтения на iPhone. Мы не собираем персональные данные, не используем аналитику и рекламу и не отслеживаем вас.</p>
+    <div class="badges"><span class="badge">Данные не собираются</span><span class="badge">100% офлайн-чтение и озвучка</span><span class="badge">Действует с декабря 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#ru">Поддержка и руководство</a>
+      <a class="btn-ghost" href="terms.html#ru">Условия и сведения об озвучке</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy: Данные не собираются</span>
+    <p><strong>Кратко и простым языком:</strong> ваш прогресс чтения, сохранённые слова, черновики писем, закладки и настройки хранятся только на вашем iPhone. В Ponte нет аккаунтов, серверов разработчика, рекламы, сторонней аналитики и трекинга.</p>
+  </div>
+
+  <section class="card" id="ru-p1">
+    <h2><span class="num">1</span>Кто отвечает и область действия</h2>
+    <p>Настоящая Политика применяется к iOS-приложению Ponte (<code>com.ponteitaliano.app</code>) и этому сайту поддержки. По вопросам конфиденциальности и удаления переписки пишите на <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="ru-p2">
+    <h2><span class="num">2</span>Какие данные мы собираем — никакие</h2>
+    <p>По классификации Apple App Store (App Privacy) Ponte относится к категории <strong>«Данные не собираются»</strong>. В приложении нет рекламных SDK, сторонней аналитики, Firebase, CloudKit и трекинга (<code>ATTrackingManager</code> не используется).</p>
+  </section>
+  <section class="card" id="ru-p3">
+    <h2><span class="num">3</span>Что хранится локально на iPhone</h2>
+    <p>Прогресс чтения, сохранённые слова, черновики писем из заданий, закладки, настройки чтения и напоминание хранятся исключительно в локальных файлах приложения и <code>UserDefaults</code> на вашем устройстве и никуда не отправляются.</p>
+  </section>
+  <section class="card" id="ru-p4">
+    <h2><span class="num">4</span>Покупки и Семейный доступ (Apple StoreKit)</h2>
+    <p>Полный доступ (<code>com.ponteitaliano.full</code>) — разовая покупка, которую полностью обрабатывает Apple через StoreKit по <a href="https://www.apple.com/legal/privacy/">Политике конфиденциальности Apple</a>. Ponte получает только подтверждённый статус покупки на устройстве и никогда не видит номер вашей карты или пароль Apple Account.</p>
+  </section>
+  <section class="card" id="ru-p5">
+    <h2><span class="num">5</span>Озвучка и офлайн-работа</h2>
+    <p>Озвучка всех 30 книг и рассказов синтезирована заранее голосом Isabella Dragon HD (Microsoft Azure Speech, платный тариф Standard S0) и встроена в приложение. Ponte не запрашивает микрофон, не записывает ваш голос и не отправляет никаких данных в Microsoft Azure.</p>
+  </section>
+  <section class="card" id="ru-p6">
+    <h2><span class="num">6</span>Напоминания, геолокация и биометрия</h2>
+    <p><strong>Напоминания:</strong> ежедневное напоминание выключено по умолчанию; при включении работает как локальное уведомление iOS без push-сервера. <strong>Геолокация:</strong> не запрашивается — небо следует за часами iPhone, а дождь и снег работают офлайн. <strong>Биометрия / код-пароль:</strong> при выборе <em>Настройки → Начать заново</em> системный <code>LocalAuthentication</code> подтверждает Face ID, Touch ID или код-пароль и передаёт Ponte только ответ «да/нет».</p>
+  </section>
+  <section class="card" id="ru-p7">
+    <h2><span class="num">7</span>Отчёты о сбоях и внешние ссылки</h2>
+    <p>Ponte не собирает телеметрию сбоев самостоятельно. Анонимизированные отчёты могут поступать от Apple только если вы сами включили «Делиться с разработчиками» в настройках iOS. Внешние ссылки в Настройках открываются в Safari.</p>
+  </section>
+  <section class="card" id="ru-p8">
+    <h2><span class="num">8</span>Хранение и удаление данных</h2>
+    <p>Локальные данные хранятся на iPhone, пока вы их не удалите или не удалите приложение. Чтобы стереть прогресс, слова, черновики, закладки и напоминание, выберите <em>Настройки → Начать заново</em> и подтвердите действие на iPhone. Это не отменяет покупку в App Store и не меняет резервные копии устройства.</p>
+  </section>
+  <section class="card" id="ru-p9">
+    <h2><span class="num">9</span>Дети и ваши права</h2>
+    <p>Ponte предназначено для взрослых и не собирает персональные данные ничьих пользователей, включая детей. Поскольку разработчик не собирает данные из приложения, на серверах нет профиля для экспорта или продажи (GDPR / UK GDPR / CCPA). Вы всегда можете запросить удаление переписки с поддержкой.</p>
+  </section>
+  <section class="card" id="ru-p10">
+    <h2><span class="num">10</span>Сайт, почта поддержки и изменения</h2>
+    <p>Этот сайт размещён на GitHub Pages, который обрабатывает стандартные HTTP-запросы. Если вы пишете на <a href="mailto:solano@tuta.io">solano@tuta.io</a>, мы используем адрес и текст письма только для ответа и храним переписку лишь столько, сколько нужно для решения вопроса. Актуальная версия политики всегда доступна на этой странице.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#ru">Поддержка</a>
+      <a href="privacy.html#ru">Политика конфиденциальности</a>
+      <a href="terms.html#ru">Условия и сведения об озвучке</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-<section class="locale" id="en" lang="en">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Privacy Policy</h1><p>What stays on your iPhone, what Apple handles, and how to reset your reading data.</p><div class="hero-links"><a class="primary" href="./#en">Support</a><a href="mailto:solano@tuta.io">Contact</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Scope and accounts</h3></header><p>Ponte does not create an account or ask for a name, email address, or phone number to sign in. This policy covers the Ponte iPhone app and support through this website.</p></li>
-<li class="card"><header><h3>Data on your iPhone</h3></header><p>Reading progress, words, drafts, and settings stay on the iPhone. Ponte does not send them to the developer, sync them through iCloud, or guarantee restoration from a backup. For example, the app remembers where you stopped reading or listening and keeps word and task activity to show your progress.</p></li>
-<li class="card"><header><h3>Purchases through Apple</h3></header><p>Apple handles purchases and restoration through the App Store. Ponte does not see your card number. Books can be read and played offline. Ponte receives purchase status from the App Store to unlock access.</p></li>
-<li class="card"><header><h3>Reminders</h3></header><p>The reading reminder is off by default. If enabled, it is a local notification on the iPhone. We do not keep a mailing list. Turn the reminder off in Ponte, or disable Ponte notifications in iPhone Settings.</p></li>
-<li class="card"><header><h3>Location</h3></header><p>Ponte does not request location. The sky follows the iPhone’s clock; optional rain and snow settings work offline.</p></li>
-<li class="card"><header><h3>Ads and analytics</h3></header><p>The app contains no ads or third-party analytics and collects no data for tracking. Ponte does not access the microphone or record your voice. The narration is synthesized in advance and bundled with the app. Ponte does not send your data or recordings to Microsoft Azure. Narration was synthesized in advance with Isabella Dragon HD (Microsoft Azure Speech, paid Standard S0 tier).</p></li>
-<li class="card"><header><h3>Retention and deletion</h3></header><p>Ponte keeps local data so you can pick up where you left off. To remove reading progress, saved words, drafts, saved positions, and reading preferences, choose Start Over in Ponte Settings and authenticate on your iPhone. This does not erase the purchase from Apple or change your device backups.</p></li>
-<li class="card"><header><h3>Website and support email</h3></header><p>GitHub Pages hosts this site and processes requests to serve the pages. If you email support, we receive your address and what you send so we can respond. You can contact us at the address below to request deletion of support correspondence we hold. We keep support correspondence for as long as needed to handle your request and meet applicable obligations.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Contact</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#en">Support</a><a href="privacy.html#en">Privacy Policy</a><a href="terms.html#en">Terms and narration credits</a></div></footer>
+
+<section class="locale" id="uk" lang="uk" data-title="Ponte — Політика конфіденційності">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Політика конфіденційності</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte створено для офлайн-читання на iPhone. Ми не збираємо персональні дані, не використовуємо рекламу чи аналітику й не відстежуємо вас.</p>
+    <div class="badges"><span class="badge">Дані не збираються</span><span class="badge">100% офлайн-читання й озвучення</span><span class="badge">Чинна з грудня 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#uk">Підтримка й посібник</a>
+      <a class="btn-ghost" href="terms.html#uk">Умови й відомості про озвучення</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy: Дані не збираються</span>
+    <p><strong>Коротко:</strong> прогрес читання, збережені слова, чернетки листів, закладки й налаштування залишаються лише на вашому iPhone. У Ponte немає акаунтів, серверів розробника, реклами, сторонньої аналітики й трекінгу.</p>
+  </div>
+
+  <section class="card" id="uk-p1">
+    <h2><span class="num">1</span>Хто відповідає</h2>
+    <p>Ця Політика стосується iOS-застосунку Ponte (<code>com.ponteitaliano.app</code>) та цього сайту підтримки. Контакт: <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="uk-p2">
+    <h2><span class="num">2</span>Які дані ми збираємо — жодних</h2>
+    <p>За класифікацією Apple App Store Ponte належить до категорії <strong>«Дані не збираються»</strong>. Немає рекламних SDK, Firebase, CloudKit, аналітики чи трекінгу.</p>
+  </section>
+  <section class="card" id="uk-p3">
+    <h2><span class="num">3</span>Що зберігається локально на iPhone</h2>
+    <p>Прогрес читання, збережені слова, чернетки листів, закладки та налаштування зберігаються лише у локальних файлах застосунку та <code>UserDefaults</code> на вашому iPhone.</p>
+  </section>
+  <section class="card" id="uk-p4">
+    <h2><span class="num">4</span>Покупки та Сімейний доступ (Apple StoreKit)</h2>
+    <p>Разову покупку повного доступу (<code>com.ponteitaliano.full</code>), Сімейний доступ, відновлення й повернення обробляє Apple через StoreKit за <a href="https://www.apple.com/legal/privacy/">Політикою конфіденційності Apple</a>. Ponte ніколи не бачить дані вашої картки.</p>
+  </section>
+  <section class="card" id="uk-p5">
+    <h2><span class="num">5</span>Озвучення й офлайн-робота</h2>
+    <p>Озвучення всіх 30 книжок і текстів синтезоване заздалегідь голосом Isabella Dragon HD (Microsoft Azure Speech, тариф Standard S0) і вбудоване в застосунок. Ponte не звертається до мікрофона й не надсилає даних у Microsoft Azure.</p>
+  </section>
+  <section class="card" id="uk-p6">
+    <h2><span class="num">6</span>Нагадування, геолокація та біометрія</h2>
+    <p>Щоденне нагадування — локальне сповіщення iOS (вимкнено за замовчуванням). Геолокація не запитується (небо відповідає годиннику iPhone, дощ і сніг працюють офлайн). Для <em>Почати знову</em> системний <code>LocalAuthentication</code> повертає лише «так/ні».</p>
+  </section>
+  <section class="card" id="uk-p7">
+    <h2><span class="num">7</span>Звіти про збої та зовнішні посилання</h2>
+    <p>Анонімні звіти про збої Apple може передавати лише за вашим вибором у налаштуваннях iOS. Зовнішні посилання відкриваються у Safari.</p>
+  </section>
+  <section class="card" id="uk-p8">
+    <h2><span class="num">8</span>Зберігання та видалення</h2>
+    <p>Щоб стерти локальні дані на iPhone, оберіть <em>Налаштування → Почати знову</em> або видаліть застосунок. Покупка в App Store та резервні копії пристрою при цьому зберігаються.</p>
+  </section>
+  <section class="card" id="uk-p9">
+    <h2><span class="num">9</span>Діти та ваші права</h2>
+    <p>Ponte призначене для дорослих і не збирає персональних даних (GDPR / UK GDPR / CCPA). Ви можете в будь-який момент запросити видалення листування з підтримкою.</p>
+  </section>
+  <section class="card" id="uk-p10">
+    <h2><span class="num">10</span>Сайт, електронна пошта й оновлення</h2>
+    <p>Сайт розміщено на GitHub Pages. Листи на <a href="mailto:solano@tuta.io">solano@tuta.io</a> використовуються лише для відповіді на ваш запит. Актуальна редакція політики завжди публікується тут.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#uk">Підтримка</a>
+      <a href="privacy.html#uk">Політика конфіденційності</a>
+      <a href="terms.html#uk">Умови й відомості про озвучення</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-<section class="locale" id="es" lang="es">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Política de privacidad</h1><p>Qué datos quedan en el iPhone, qué gestiona Apple y cómo borrar tu progreso.</p><div class="hero-links"><a class="primary" href="./#es">Ayuda</a><a href="mailto:solano@tuta.io">Contacto</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Alcance y cuentas</h3></header><p>Ponte no crea cuentas ni solicita nombre, correo electrónico o teléfono para iniciar sesión. Esta política se aplica a la aplicación Ponte para iPhone y a la asistencia a través de este sitio web.</p></li>
-<li class="card"><header><h3>Datos en el iPhone</h3></header><p>El progreso de lectura, las palabras, los borradores y los ajustes se quedan en el iPhone. Ponte no los envía al desarrollador, no los sincroniza mediante iCloud ni garantiza recuperarlos desde una copia de seguridad. Por ejemplo, la aplicación recuerda dónde dejaste la lectura o la escucha y guarda la actividad de palabras y ejercicios para mostrar tu progreso.</p></li>
-<li class="card"><header><h3>Compras a través de Apple</h3></header><p>Apple gestiona las compras y su restauración a través del App Store. Ponte no ve el número de tu tarjeta. Puedes leer y escuchar los libros sin conexión. Ponte recibe del App Store el estado de la compra para desbloquear el acceso.</p></li>
-<li class="card"><header><h3>Recordatorios</h3></header><p>El recordatorio de lectura está desactivado por defecto. Si lo activas, será una notificación local del iPhone. No mantenemos listas de correo. Puedes desactivar el recordatorio en Ponte o las notificaciones de Ponte en los ajustes del iPhone.</p></li>
-<li class="card"><header><h3>Ubicación</h3></header><p>Ponte no solicita la ubicación. El cielo cambia según la hora del iPhone; puedes activar la lluvia o la nieve manualmente sin conexión.</p></li>
-<li class="card"><header><h3>Publicidad y análisis</h3></header><p>La aplicación no contiene publicidad ni servicios de análisis de terceros y no recopila datos para seguimiento. Ponte no accede al micrófono ni graba tu voz. La narración se sintetiza de antemano y se incluye en la aplicación. Ponte no envía tus datos ni grabaciones a Microsoft Azure. La narración se generó previamente con la voz Isabella Dragon HD (Microsoft Azure Speech, nivel de pago Standard S0).</p></li>
-<li class="card"><header><h3>Conservación y eliminación</h3></header><p>Ponte conserva datos en local para que puedas continuar donde lo dejaste. Para borrar el progreso, las palabras guardadas, los borradores, las posiciones y las preferencias de lectura, elige Empezar de nuevo en los ajustes de Ponte y confirma la acción en el iPhone. Esto no borra la compra de Apple ni modifica las copias de seguridad del dispositivo.</p></li>
-<li class="card"><header><h3>Sitio web y correo de asistencia</h3></header><p>GitHub Pages aloja este sitio y procesa las solicitudes necesarias para mostrarlo. Si escribes a asistencia, recibimos tu dirección y el contenido que envíes para poder responder. Puedes solicitar que borremos la correspondencia que conservamos escribiendo a la dirección indicada abajo. Conservamos la correspondencia de asistencia el tiempo necesario para gestionar tu solicitud y cumplir las obligaciones aplicables.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Contacto</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#es">Ayuda</a><a href="privacy.html#es">Política de privacidad</a><a href="terms.html#es">Condiciones y créditos de narración</a></div></footer>
+
+<section class="locale" id="es" lang="es" data-title="Ponte — Política de privacidad">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Política de privacidad</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte está diseñado para leer italiano sin conexión en tu iPhone. No recopilamos datos personales, ni usamos anuncios ni analítica.</p>
+    <div class="badges"><span class="badge">Datos no recopilados</span><span class="badge">100% sin conexión</span><span class="badge">Vigente: diciembre de 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#es">Soporte y guía</a>
+      <a class="btn-ghost" href="terms.html#es">Términos y créditos</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy: Datos no recopilados</span>
+    <p><strong>En resumen:</strong> tu progreso de lectura, palabras guardadas, borradores de cartas, marcadores y preferencias permanecen únicamente en tu iPhone. Sin cuentas, sin servidores propios, sin anuncios ni rastreo.</p>
+  </div>
+
+  <section class="card" id="es-p1">
+    <h2><span class="num">1</span>Responsable y alcance</h2>
+    <p>Esta política se aplica a la app iOS Ponte (<code>com.ponteitaliano.app</code>) y a este sitio de soporte. Contacto: <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="es-p2">
+    <h2><span class="num">2</span>Datos que recopilamos — Ninguno</h2>
+    <p>Según Apple App Privacy, Ponte es una app de <strong>Datos no recopilados</strong>. No incluye SDK publicitarios, analítica de terceros, Firebase, CloudKit ni rastreo.</p>
+  </section>
+  <section class="card" id="es-p3">
+    <h2><span class="num">3</span>Qué permanece en tu iPhone</h2>
+    <p>Progreso, palabras guardadas, borradores, marcadores y ajustes se guardan solo en archivos locales y <code>UserDefaults</code> en tu dispositivo.</p>
+  </section>
+  <section class="card" id="es-p4">
+    <h2><span class="num">4</span>Compras y En familia (Apple StoreKit)</h2>
+    <p>La compra única (<code>com.ponteitaliano.full</code>) la gestiona íntegramente Apple según la <a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a>. Ponte nunca recibe datos de tu tarjeta.</p>
+  </section>
+  <section class="card" id="es-p5">
+    <h2><span class="num">5</span>Audio y funcionamiento sin conexión</h2>
+    <p>La narración de los 30 libros y textos fue sintetizada previamente con Isabella Dragon HD (Microsoft Azure Speech, plan Standard S0) e incluida en la app. Ponte no accede al micrófono ni envía datos a Microsoft Azure.</p>
+  </section>
+  <section class="card" id="es-p6">
+    <h2><span class="num">6</span>Recordatorios, ubicación y biometría</h2>
+    <p>El recordatorio diario es una notificación local (desactivado por defecto). Ponte no solicita ubicación (el cielo sigue el reloj del iPhone). Para <em>Empezar de nuevo</em>, iOS <code>LocalAuthentication</code> solo devuelve sí/no.</p>
+  </section>
+  <section class="card" id="es-p7">
+    <h2><span class="num">7</span>Informes de fallos y enlaces externos</h2>
+    <p>Los informes anónimos de fallos solo existen si los activas en iOS. Los enlaces externos se abren en Safari.</p>
+  </section>
+  <section class="card" id="es-p8">
+    <h2><span class="num">8</span>Conservación y eliminación</h2>
+    <p>Usa <em>Ajustes → Empezar de nuevo</em> o desinstala la app para borrar los datos locales. Tu compra del App Store no se elimina.</p>
+  </section>
+  <section class="card" id="es-p9">
+    <h2><span class="num">9</span>Menores y tus derechos</h2>
+    <p>Ponte es para adultos y no recopila datos personales (RGPD / CCPA). Puedes solicitar la eliminación de correos de soporte en cualquier momento.</p>
+  </section>
+  <section class="card" id="es-p10">
+    <h2><span class="num">10</span>Sitio web, correo de soporte y cambios</h2>
+    <p>Este sitio está alojado en GitHub Pages. Los correos enviados a <a href="mailto:solano@tuta.io">solano@tuta.io</a> se usan solo para responderte. La versión vigente siempre está publicada aquí.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#es">Soporte</a>
+      <a href="privacy.html#es">Política de privacidad</a>
+      <a href="terms.html#es">Términos y créditos</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-<section class="locale" id="de" lang="de">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Datenschutzerklärung</h1><p>Was auf deinem iPhone bleibt, was Apple verarbeitet und wie du deinen Lesefortschritt löschst.</p><div class="hero-links"><a class="primary" href="./#de">Support</a><a href="mailto:solano@tuta.io">Kontakt</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Geltungsbereich und Konten</h3></header><p>Ponte erstellt kein Konto und fragt zur Anmeldung weder nach Namen, E-Mail-Adresse noch Telefonnummer. Diese Erklärung gilt für die iPhone-App Ponte und den Support über diese Website.</p></li>
-<li class="card"><header><h3>Daten auf deinem iPhone</h3></header><p>Lesefortschritt, Wörter, Entwürfe und Einstellungen bleiben auf dem iPhone. Ponte sendet sie nicht an den Entwickler, synchronisiert sie nicht über iCloud und garantiert keine Wiederherstellung aus einem Backup. Die App merkt sich zum Beispiel deine Lese- und Hörpositionen sowie den Stand bei Wörtern und Aufgaben, um dir deinen Fortschritt zu zeigen.</p></li>
-<li class="card"><header><h3>Käufe über Apple</h3></header><p>Apple wickelt Käufe und die Wiederherstellung über den App Store ab. Ponte sieht keine Kartennummer. Die Bücher lassen sich offline lesen und anhören. Ponte erhält vom App Store den Kaufstatus, um den Zugriff freizuschalten.</p></li>
-<li class="card"><header><h3>Erinnerungen</h3></header><p>Die Leseerinnerung ist standardmäßig aus. Falls aktiviert, erscheint eine lokale Mitteilung auf dem iPhone. Wir führen keine Mailingliste. Du kannst die Erinnerung in Ponte ausschalten oder Ponte-Mitteilungen in den iPhone-Einstellungen deaktivieren.</p></li>
-<li class="card"><header><h3>Standort</h3></header><p>Ponte fragt keinen Standort ab. Der Himmel richtet sich nach der iPhone-Uhr; optionale Regen- und Schneeeinstellungen funktionieren offline.</p></li>
-<li class="card"><header><h3>Werbung und Analyse</h3></header><p>Die App enthält keine Werbung oder Analysedienste von Drittanbietern und sammelt keine Daten zum Tracking. Ponte greift nicht auf das Mikrofon zu und nimmt deine Stimme nicht auf. Die synthetische Stimme wurde vorab aufgenommen und ist in der App enthalten. Ponte sendet weder deine Daten noch Aufnahmen an Microsoft Azure. Die Aufnahmen wurden vorab mit der Stimme Isabella Dragon HD synthetisiert (Microsoft Azure Speech, kostenpflichtiger Tarif Standard S0).</p></li>
-<li class="card"><header><h3>Aufbewahrung und Löschung</h3></header><p>Ponte speichert Daten lokal, damit du dort weitermachen kannst, wo du aufgehört hast. Um Fortschritt, gespeicherte Wörter, Entwürfe, Positionen und Leseeinstellungen zu löschen, wähle in den Ponte-Einstellungen Neu anfangen und bestätige den Vorgang auf dem iPhone. Der Kauf bei Apple und deine Gerätesicherungen bleiben unverändert.</p></li>
-<li class="card"><header><h3>Website und Support-E-Mail</h3></header><p>GitHub Pages hostet diese Website und verarbeitet Anfragen, um dir die Seiten bereitzustellen. Wenn du dem Support schreibst, erhalten wir deine Adresse und die gesendeten Inhalte, damit wir antworten können. Unter der folgenden Adresse kannst du uns um die Löschung der bei uns vorhandenen Korrespondenz bitten. Wir bewahren Support-Korrespondenz so lange auf, wie dies zur Bearbeitung deiner Anfrage und zur Erfüllung geltender Pflichten erforderlich ist.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Kontakt</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#de">Support</a><a href="privacy.html#de">Datenschutzerklärung</a><a href="terms.html#de">Nutzungsbedingungen und Sprecherhinweis</a></div></footer>
+
+<section class="locale" id="de" lang="de" data-title="Ponte — Datenschutzerklärung">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Datenschutzerklärung</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte ist für das Offline-Lesen auf dem iPhone gebaut. Wir erfassen keine personenbezogenen Daten, keine Werbung und kein Tracking.</p>
+    <div class="badges"><span class="badge">Keine Daten erfasst</span><span class="badge">100% Offline</span><span class="badge">Stand: Dezember 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#de">Hilfe & Anleitung</a>
+      <a class="btn-ghost" href="terms.html#de">Bedingungen & Sprecherangaben</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy: Keine Daten erfasst</span>
+    <p><strong>Kurz zusammengefasst:</strong> Lesefortschritt, gespeicherte Wörter, Briefentwürfe, Lesezeichen und Einstellungen bleiben ausschließlich auf Ihrem iPhone. Kein Konto, kein Entwickler-Server, keine Werbung, keine Analyse-SDKs.</p>
+  </div>
+
+  <section class="card" id="de-p1">
+    <h2><span class="num">1</span>Verantwortlicher & Geltungsbereich</h2>
+    <p>Diese Erklärung gilt für die iOS-App Ponte (<code>com.ponteitaliano.app</code>) und diese Support-Website. Kontakt: <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="de-p2">
+    <h2><span class="num">2</span>Welche Daten wir erfassen — Keine</h2>
+    <p>Gemäß Apple App Privacy gehört Ponte zur Kategorie <strong>„Keine Daten erfasst“</strong>. Kein Werbe-SDK, kein Firebase, kein CloudKit, kein Tracking.</p>
+  </section>
+  <section class="card" id="de-p3">
+    <h2><span class="num">3</span>Was lokal auf Ihrem iPhone bleibt</h2>
+    <p>Fortschritt, Wörter, Entwürfe, Lesezeichen und Einstellungen werden nur lokal in App-Dateien und <code>UserDefaults</code> gespeichert.</p>
+  </section>
+  <section class="card" id="de-p4">
+    <h2><span class="num">4</span>Käufe & Familienfreigabe (Apple StoreKit)</h2>
+    <p>Der Einmalkauf (<code>com.ponteitaliano.full</code>) wird vollständig von Apple gemäß <a href="https://www.apple.com/legal/privacy/">Apples Datenschutzrichtlinie</a> abgewickelt. Ponte erhält niemals Kartendaten.</p>
+  </section>
+  <section class="card" id="de-p5">
+    <h2><span class="num">5</span>Audio & Offline-Verarbeitung</h2>
+    <p>Die Sprachausgabe aller 30 Bücher und Texte wurde vorab mit Isabella Dragon HD (Microsoft Azure Speech, Standard S0) erzeugt und in die App integriert. Kein Mikrofonzugriff, keine Datenübertragung an Microsoft Azure.</p>
+  </section>
+  <section class="card" id="de-p6">
+    <h2><span class="num">6</span>Erinnerungen, Standort & Biometrie</h2>
+    <p>Die Leseerinnerung ist eine lokale iOS-Mitteilung (standardmäßig aus). Ponte fragt keinen Standort ab (der Himmel folgt der iPhone-Uhr). Für <em>Neu beginnen</em> liefert <code>LocalAuthentication</code> nur Ja/Nein.</p>
+  </section>
+  <section class="card" id="de-p7">
+    <h2><span class="num">7</span>Absturzberichte & externe Links</h2>
+    <p>Anonyme Absturzberichte sendet nur Apple, falls Sie dies in iOS aktiviert haben. Externe Links öffnen in Safari.</p>
+  </section>
+  <section class="card" id="de-p8">
+    <h2><span class="num">8</span>Speicherung & Löschung</h2>
+    <p>Über <em>Einstellungen → Neu beginnen</em> oder Deinstallation löschen Sie lokale Daten auf diesem iPhone. Ihr App-Store-Kauf bleibt erhalten.</p>
+  </section>
+  <section class="card" id="de-p9">
+    <h2><span class="num">9</span>Kinder & Ihre Rechte</h2>
+    <p>Ponte richtet sich an Erwachsene und erhebt keine personenbezogenen Daten (DSGVO / CCPA). Die Löschung von Support-E-Mails können Sie jederzeit anfordern.</p>
+  </section>
+  <section class="card" id="de-p10">
+    <h2><span class="num">10</span>Website, Support-E-Mails & Änderungen</h2>
+    <p>Diese Website wird über GitHub Pages bereitgestellt. E-Mails an <a href="mailto:solano@tuta.io">solano@tuta.io</a> dienen ausschließlich der Beantwortung Ihrer Anfrage. Änderungen werden stets auf dieser Seite veröffentlicht.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#de">Hilfe</a>
+      <a href="privacy.html#de">Datenschutz</a>
+      <a href="terms.html#de">Bedingungen & Sprecherangaben</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-<section class="locale" id="fr" lang="fr">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Politique de confidentialité</h1><p>Ce qui reste sur votre iPhone, ce qu’Apple traite et comment effacer votre progression.</p><div class="hero-links"><a class="primary" href="./#fr">Assistance</a><a href="mailto:solano@tuta.io">Contact</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Champ d’application et comptes</h3></header><p>Ponte ne crée pas de compte et ne demande ni nom, ni adresse e-mail, ni numéro de téléphone pour se connecter. Cette politique s’applique à l’application Ponte pour iPhone et à l’assistance proposée via ce site.</p></li>
-<li class="card"><header><h3>Données sur votre iPhone</h3></header><p>Le progrès de lecture, les mots, les brouillons et les réglages restent sur l’iPhone. Ponte ne les envoie pas au développeur, ne les synchronise pas via iCloud et ne garantit pas leur restauration à partir d’une sauvegarde. L’application mémorise par exemple vos positions de lecture et d’écoute et l’état des mots et exercices pour afficher vos progrès.</p></li>
-<li class="card"><header><h3>Achats via Apple</h3></header><p>Apple gère les achats et leur restauration via l’App Store. Ponte n’a pas accès au numéro de carte. On peut lire et écouter les livres hors ligne. Ponte reçoit l’état de l’achat de l’App Store pour débloquer l’accès.</p></li>
-<li class="card"><header><h3>Rappels</h3></header><p>Le rappel de lecture est désactivé par défaut. Une fois activé, c’est une notification locale sur l’iPhone. Nous n’entretenons pas de liste de diffusion. Vous pouvez désactiver le rappel dans Ponte ou couper les notifications de Ponte dans les réglages de l’iPhone.</p></li>
-<li class="card"><header><h3>Localisation</h3></header><p>Ponte ne demande pas la localisation. Le ciel suit l’heure de l’iPhone ; la pluie et la neige facultatives fonctionnent hors ligne.</p></li>
-<li class="card"><header><h3>Publicité et analyse</h3></header><p>L’application ne contient ni publicité ni analyse de tiers, et ne collecte pas de données de suivi. Ponte n’accède pas au microphone et n’enregistre pas votre voix. La narration est synthétisée à l’avance et intégrée à l’application. Ponte n’envoie pas vos données ni vos enregistrements à Microsoft Azure. La narration a été synthétisée à l’avance avec la voix Isabella Dragon HD (Microsoft Azure Speech, offre payante Standard S0).</p></li>
-<li class="card"><header><h3>Conservation et suppression</h3></header><p>Ponte conserve les données localement pour vous permettre de reprendre là où vous vous êtes arrêté. Pour effacer les progrès, les mots enregistrés, les brouillons, les positions et les préférences de lecture, choisissez Recommencer dans les réglages de Ponte et confirmez sur l’iPhone. Cela ne supprime pas l’achat chez Apple et ne modifie pas les sauvegardes de l’appareil.</p></li>
-<li class="card"><header><h3>Site web et courriels au support</h3></header><p>GitHub Pages héberge ce site et traite les requêtes nécessaires à l’affichage des pages. Si vous écrivez à l’assistance, nous recevons votre adresse et les éléments envoyés afin de vous répondre. Vous pouvez nous demander de supprimer la correspondance que nous détenons en écrivant à l’adresse ci-dessous. Nous conservons les courriels d’assistance le temps nécessaire au traitement de votre demande et au respect des obligations applicables.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Contact</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#fr">Assistance</a><a href="privacy.html#fr">Politique de confidentialité</a><a href="terms.html#fr">Conditions d’utilisation et crédits de narration</a></div></footer>
+
+<section class="locale" id="fr" lang="fr" data-title="Ponte — Politique de confidentialité">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Politique de confidentialité</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte est conçu pour lire l’italien hors ligne sur iPhone. Nous ne collectons aucune donnée personnelle, sans publicité ni suivi.</p>
+    <div class="badges"><span class="badge">Données non collectées</span><span class="badge">100% hors ligne</span><span class="badge">En vigueur : décembre 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#fr">Assistance et guide</a>
+      <a class="btn-ghost" href="terms.html#fr">Conditions et crédits audio</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy : Données non collectées</span>
+    <p><strong>En bref :</strong> votre progression, vos mots enregistrés, brouillons de lettres, signets et réglages restent uniquement sur votre iPhone. Aucun compte, aucun serveur tiers, aucune publicité ni analyse.</p>
+  </div>
+
+  <section class="card" id="fr-p1">
+    <h2><span class="num">1</span>Responsable et champ d’application</h2>
+    <p>Cette politique couvre l’application iOS Ponte (<code>com.ponteitaliano.app</code>) et ce site d’assistance. Contact : <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="fr-p2">
+    <h2><span class="num">2</span>Données collectées — Aucune</h2>
+    <p>Selon Apple App Privacy, Ponte est une app <strong>Données non collectées</strong>. Aucun SDK publicitaire, aucune analyse tierce, ni Firebase, ni CloudKit, ni suivi.</p>
+  </section>
+  <section class="card" id="fr-p3">
+    <h2><span class="num">3</span>Ce qui reste sur votre iPhone</h2>
+    <p>Progression, mots, brouillons, signets et réglages sont stockés uniquement dans les fichiers locaux et <code>UserDefaults</code> sur votre iPhone.</p>
+  </section>
+  <section class="card" id="fr-p4">
+    <h2><span class="num">4</span>Achats et Partage familial (Apple StoreKit)</h2>
+    <p>L’achat unique (<code>com.ponteitaliano.full</code>) est entièrement traité par Apple selon la <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité d’Apple</a>. Ponte ne voit jamais votre carte bancaire.</p>
+  </section>
+  <section class="card" id="fr-p5">
+    <h2><span class="num">5</span>Audio et fonctionnement hors ligne</h2>
+    <p>La narration des 30 livres et textes a été synthétisée à l’avance avec Isabella Dragon HD (Microsoft Azure Speech, offre Standard S0) et intégrée dans l’app. Aucun accès au microphone, aucune donnée envoyée à Microsoft Azure.</p>
+  </section>
+  <section class="card" id="fr-p6">
+    <h2><span class="num">6</span>Rappels, localisation et biométrie</h2>
+    <p>Le rappel quotidien est une notification locale iOS (désactivé par défaut). Ponte ne demande pas la localisation (le ciel suit l’horloge de l’iPhone). Pour <em>Recommencer</em>, <code>LocalAuthentication</code> ne renvoie que oui/non.</p>
+  </section>
+  <section class="card" id="fr-p7">
+    <h2><span class="num">7</span>Rapports de plantage et liens externes</h2>
+    <p>Des rapports anonymes peuvent provenir d’Apple uniquement si vous l’activez dans iOS. Les liens externes s’ouvrent dans Safari.</p>
+  </section>
+  <section class="card" id="fr-p8">
+    <h2><span class="num">8</span>Conservation et suppression</h2>
+    <p>Utilisez <em>Réglages → Recommencer</em> ou désinstallez l’app pour effacer vos données locales. Votre achat App Store reste intact.</p>
+  </section>
+  <section class="card" id="fr-p9">
+    <h2><span class="num">9</span>Enfants et vos droits</h2>
+    <p>Ponte s’adresse aux adultes et ne collecte aucune donnée personnelle (RGPD / CCPA). Vous pouvez demander la suppression de vos e-mails d’assistance à tout moment.</p>
+  </section>
+  <section class="card" id="fr-p10">
+    <h2><span class="num">10</span>Hébergement, e-mails d’assistance et mises à jour</h2>
+    <p>Ce site est hébergé par GitHub Pages. Les messages envoyés à <a href="mailto:solano@tuta.io">solano@tuta.io</a> servent uniquement à vous répondre. La version à jour est toujours publiée ici.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#fr">Assistance</a>
+      <a href="privacy.html#fr">Confidentialité</a>
+      <a href="terms.html#fr">Conditions et crédits audio</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-<section class="locale" id="it" lang="it">
-<header class="hero"><p class="eyebrow">Ponte</p><h1>Informativa sulla privacy</h1><p>Quali dati restano sull’iPhone, cosa gestisce Apple e come cancellare i tuoi progressi.</p><div class="hero-links"><a class="primary" href="./#it">Assistenza</a><a href="mailto:solano@tuta.io">Contatti</a></div></header>
-<ul class="policy-list" role="list"><li class="card"><header><h3>Ambito e account</h3></header><p>Ponte non crea account e non chiede nome, e-mail o telefono per accedere. Questa informativa riguarda l’app Ponte per iPhone e l’assistenza tramite questo sito.</p></li>
-<li class="card"><header><h3>Dati sull’iPhone</h3></header><p>Progressi di lettura, parole, bozze e impostazioni restano sull’iPhone. Ponte non li invia allo sviluppatore, non li sincronizza tramite iCloud e non ne garantisce il ripristino da un backup. Per esempio, l’app ricorda dove hai interrotto la lettura o l’ascolto e lo stato delle parole e delle attività per mostrarti i progressi.</p></li>
-<li class="card"><header><h3>Acquisti tramite Apple</h3></header><p>Apple gestisce acquisti e ripristino tramite App Store. Ponte non vede il numero della carta. Si può leggere e ascoltare i libri offline. Ponte riceve lo stato dell’acquisto dall’App Store per sbloccare l’accesso.</p></li>
-<li class="card"><header><h3>Promemoria</h3></header><p>Il promemoria di lettura è disattivato per impostazione predefinita. Se attivato, è una notifica locale dell’iPhone. Non teniamo liste di distribuzione. Puoi disattivare il promemoria in Ponte o le notifiche di Ponte nelle impostazioni dell’iPhone.</p></li>
-<li class="card"><header><h3>Posizione</h3></header><p>Ponte non chiede la posizione. Il cielo segue l’ora dell’iPhone; pioggia e neve facoltative funzionano offline.</p></li>
-<li class="card"><header><h3>Pubblicità e analisi</h3></header><p>L’app non contiene pubblicità o strumenti di analisi di terzi e non raccoglie dati di tracciamento. Ponte non accede al microfono e non registra la tua voce. La narrazione viene sintetizzata in anticipo e inclusa nell’app. Ponte non invia i tuoi dati o le tue registrazioni a Microsoft Azure. La narrazione è stata sintetizzata in anticipo con la voce Isabella Dragon HD (Microsoft Azure Speech, piano a pagamento Standard S0).</p></li>
-<li class="card"><header><h3>Conservazione e cancellazione</h3></header><p>Ponte conserva i dati in locale per permetterti di riprendere da dove eri rimasto. Per eliminare progressi, parole salvate, bozze, posizioni e preferenze di lettura, scegli di ricominciare da capo nelle impostazioni di Ponte e conferma sull’iPhone. L’acquisto presso Apple e i backup del dispositivo non vengono modificati.</p></li>
-<li class="card"><header><h3>Sito ed e-mail di assistenza</h3></header><p>GitHub Pages ospita questo sito e gestisce le richieste per mostrarne le pagine. Se scrivi all’assistenza, riceviamo il tuo indirizzo e quanto invii per poterti rispondere. Puoi chiedere di cancellare la corrispondenza in nostro possesso scrivendo all’indirizzo qui sotto. Conserviamo i messaggi di assistenza per il tempo necessario a gestire la richiesta e adempiere agli obblighi applicabili.</p></li></ul>
-<footer class="contact"><h2 style="font-size:1.45rem">Contatti</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#it">Assistenza</a><a href="privacy.html#it">Informativa sulla privacy</a><a href="terms.html#it">Condizioni d’uso e crediti della voce</a></div></footer>
+
+<section class="locale" id="it" lang="it" data-title="Ponte — Informativa sulla privacy">
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="ponte-icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3256"/><stop offset="100%" stop-color="#101d33"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5dc9f"/><stop offset="100%" stop-color="#c99742"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#pg)"/><path d="M12 42 C20 24, 44 24, 52 42" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round"/><path d="M10 44 H54" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity=".85"/><circle cx="32" cy="19" r="5" fill="url(#gold)"/><path d="M22 44 V35 M32 44 V30 M42 44 V35" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>
+      <div>
+        <p class="eyebrow">Ponte</p>
+        <h1>Informativa sulla privacy</h1>
+      </div>
+    </div>
+    <p class="lead">Ponte è progettata per leggere l’italiano offline su iPhone. Non raccogliamo dati personali, non usiamo pubblicità né tracciamento.</p>
+    <div class="badges"><span class="badge">Dati non raccolti</span><span class="badge">100% Offline</span><span class="badge">In vigore: dicembre 2026</span></div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./#it">Assistenza e guida</a>
+      <a class="btn-ghost" href="terms.html#it">Condizioni e crediti voce</a>
+    </div>
+  </header>
+
+  <div class="summary-box">
+    <span class="ok-pill">Apple App Privacy: Dati non raccolti</span>
+    <p><strong>In breve:</strong> progressi di lettura, parole salvate, bozze di lettere, segnalibri e preferenze restano esclusivamente sul tuo iPhone. Nessun account, nessun server dello sviluppatore, nessuna pubblicità e nessun tracciamento.</p>
+  </div>
+
+  <section class="card" id="it-p1">
+    <h2><span class="num">1</span>Titolare e ambito</h2>
+    <p>Questa informativa riguarda l’app iOS Ponte (<code>com.ponteitaliano.app</code>) e questo sito di assistenza. Contatto: <a href="mailto:solano@tuta.io">solano@tuta.io</a>.</p>
+  </section>
+  <section class="card" id="it-p2">
+    <h2><span class="num">2</span>Dati raccolti — Nessuno</h2>
+    <p>Secondo Apple App Privacy, Ponte è un’app <strong>Dati non raccolti</strong>. Nessun SDK pubblicitario, nessuna analisi di terze parti, nessun Firebase/CloudKit e nessun tracciamento.</p>
+  </section>
+  <section class="card" id="it-p3">
+    <h2><span class="num">3</span>Cosa resta sul tuo iPhone</h2>
+    <p>Progressi, parole salvate, bozze, segnalibri e impostazioni restano esclusivamente nei file locali dell’app e in <code>UserDefaults</code> sul tuo dispositivo.</p>
+  </section>
+  <section class="card" id="it-p4">
+    <h2><span class="num">4</span>Acquisti e In famiglia (Apple StoreKit)</h2>
+    <p>L’acquisto unico (<code>com.ponteitaliano.full</code>) è gestito interamente da Apple secondo l’<a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy di Apple</a>. Ponte non vede mai i dati della tua carta.</p>
+  </section>
+  <section class="card" id="it-p5">
+    <h2><span class="num">5</span>Audio e funzionamento offline</h2>
+    <p>La narrazione di tutti i 30 libri e testi è sintetizzata in anticipo con Isabella Dragon HD (Microsoft Azure Speech, piano Standard S0) e inclusa nell’app. Ponte non usa il microfono e non invia dati a Microsoft Azure.</p>
+  </section>
+  <section class="card" id="it-p6">
+    <h2><span class="num">6</span>Promemoria, posizione e biometria</h2>
+    <p>Il promemoria giornaliero è una notifica locale iOS (disattivo di default). Ponte non richiede la posizione (il cielo segue l’orologio dell’iPhone). Per <em>Ricomincia da capo</em>, <code>LocalAuthentication</code> restituisce solo sì/no.</p>
+  </section>
+  <section class="card" id="it-p7">
+    <h2><span class="num">7</span>Report di arresto anomalo e link esterni</h2>
+    <p>Eventuali report anonimi dipendono solo dalle impostazioni iOS di Apple. I link esterni si aprono in Safari.</p>
+  </section>
+  <section class="card" id="it-p8">
+    <h2><span class="num">8</span>Conservazione ed eliminazione</h2>
+    <p>Usa <em>Impostazioni → Ricomincia da capo</em> o disinstalla l’app per eliminare i dati locali. L’acquisto App Store non viene rimosso.</p>
+  </section>
+  <section class="card" id="it-p9">
+    <h2><span class="num">9</span>Minori e tuoi diritti</h2>
+    <p>Ponte è pensata per adulti e non raccoglie dati personali (GDPR / CCPA). Puoi chiedere in qualsiasi momento la cancellazione delle e-mail di assistenza.</p>
+  </section>
+  <section class="card" id="it-p10">
+    <h2><span class="num">10</span>Sito web, e-mail di assistenza e modifiche</h2>
+    <p>Questo sito è ospitato su GitHub Pages. Le e-mail a <a href="mailto:solano@tuta.io">solano@tuta.io</a> sono usate solo per risponderti. La versione aggiornata è sempre pubblicata su questa pagina.</p>
+  </section>
+
+  <footer class="site-footer">
+    <span>Ponte · iOS</span>
+    <div class="footer-links">
+      <a href="./#it">Assistenza</a>
+      <a href="privacy.html#it">Informativa sulla privacy</a>
+      <a href="terms.html#it">Condizioni e crediti voce</a>
+      <a href="mailto:solano@tuta.io">solano@tuta.io</a>
+    </div>
+  </footer>
 </section>
-</main></body></html>
+</main>
+<script>
+(function () {
+  document.documentElement.classList.remove("no-js");
+  var supported = ["en", "ru", "uk", "es", "de", "fr", "it"];
+  function pickInitial() {
+    var h = (location.hash || "").replace(/^#/, "").split("-")[0].toLowerCase();
+    if (supported.indexOf(h) !== -1) return h;
+    var nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+    if (supported.indexOf(nav) !== -1) return nav;
+    return "en";
+  }
+  function setLang(lang, updateHash) {
+    if (supported.indexOf(lang) === -1) lang = "en";
+    document.querySelectorAll(".locale").forEach(function (el) {
+      el.classList.toggle("active", el.id === lang);
+    });
+    document.querySelectorAll(".langbar a").forEach(function (a) {
+      a.classList.toggle("active", a.getAttribute("data-lang") === lang);
+    });
+    var active = document.getElementById(lang);
+    if (active) {
+      var t = active.getAttribute("data-title");
+      if (t) document.title = t;
+      document.documentElement.lang = lang;
+    }
+    document.querySelectorAll("[data-page-link]").forEach(function (a) {
+      var base = a.getAttribute("data-page-link");
+      a.setAttribute("href", base + "#" + lang);
+    });
+    if (updateHash) history.replaceState(null, "", "#" + lang);
+  }
+  document.querySelectorAll(".langbar a").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      setLang(a.getAttribute("data-lang"), true);
+    });
+  });
+  window.addEventListener("hashchange", function () {
+    var h = (location.hash || "").replace(/^#/, "").split("-")[0].toLowerCase();
+    if (supported.indexOf(h) !== -1) setLang(h, false);
+  });
+  setLang(pickInitial(), false);
+})();
+</script>
+</body>
+</html>
