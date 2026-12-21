@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ponte · Terms and narration credits</title><style>:root {
+  color-scheme: light dark; --paper:#f8f4eb; --surface:#fffdf9; --ink:#192538;
+  --muted:#4e5864; --line:#ded5c4; --gold:#785016; --gold-soft:#f5e8ce;
+  --hero:#13223a; --hero-ink:#fff5e3; --hero-muted:#eadbc4; --hero-gold:#ebca8b;
+  --shadow:0 12px 30px #23334812;
+}
+@media (prefers-color-scheme:dark) {
+ :root{--paper:#0e1726;--surface:#172237;--ink:#f4eadb;--muted:#d0c4b5;
+ --line:#334052;--gold:#ffda99;--gold-soft:#253752;--shadow:0 12px 32px #0003}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2{font:600 clamp(2.2rem,4.6vw,4.2rem)/1.06 Georgia,serif;text-wrap:balance}
+h3{font-size:1.12rem;line-height:1.32}
+a{color:var(--gold);overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 4px 16px #13223a12}
+.bar{margin:auto;max-width:76rem;padding:.7rem clamp(1rem,4vw,2.5rem);display:flex;align-items:center;justify-content:space-between;gap:.55rem 1rem;flex-wrap:wrap}
+.brand{font:600 1.65rem/1 Georgia,serif;text-decoration:none;color:var(--ink)}
+nav{display:flex;align-items:center;gap:.22rem;flex-wrap:wrap}
+nav a,.hero-links a{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:.32rem .73rem;border-radius:99px;text-decoration:none;font-size:.88rem;font-weight:650}
+nav a:hover,nav a:focus-visible{background:var(--gold-soft)}
+main{max-width:76rem;margin:auto;padding:clamp(.65rem,3vw,2.5rem) clamp(.75rem,4vw,2.5rem) 4rem}
+.locale{scroll-margin:130px;margin-bottom:2.5rem}
+@supports selector(body:has(.locale:target)) {
+ body:not(:has(.locale:target)) .locale:not(#ru),body:has(.locale:target) .locale:not(:target){display:none}
+}
+.hero{padding:clamp(1.35rem,5vw,4.5rem);border-radius:1.55rem;background:radial-gradient(ellipse at 91% 9%,#b6873f38,transparent 58%),linear-gradient(145deg,#172947,var(--hero));color:var(--hero-ink);box-shadow:var(--shadow);overflow:hidden}
+.hero .eyebrow{margin-bottom:.9rem;color:var(--hero-gold);font-size:.77rem;letter-spacing:.24em;text-transform:uppercase;font-weight:750}
+.hero p:not(.eyebrow){color:var(--hero-muted);margin-top:1rem;max-width:68ch}
+.hero-links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.45rem}
+.hero-links a{color:var(--hero-ink);border:1px solid #f3d9a475}
+.hero-links .primary{background:var(--hero-gold);color:#182238;border-color:transparent}
+.guide,.policy-list{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem;list-style:none;padding:0;margin:1.2rem 0}
+.card{grid-column:span 6;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,1.55rem);box-shadow:var(--shadow)}
+.guide .quick{grid-column:span 4}
+.card header{display:flex;align-items:flex-start;gap:.65rem}
+.num{display:inline-grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--gold-soft);color:var(--gold);font-size:.83rem;font-weight:800}
+.card p,.contact p,.detail p{margin-top:.65rem;color:var(--muted)}
+.card header h3{margin-top:.26rem}
+.policy-list .card{grid-column:span 6}
+.contact,.detail{border:1px solid var(--line);border-radius:1rem;background:var(--surface);padding:clamp(1.1rem,4vw,2.1rem);margin:1rem 0}
+.contact .link{display:inline-flex;align-items:center;min-height:44px;padding-right:1rem;font-weight:700}
+.legal{margin-top:1.15rem;display:flex;gap:.4rem 1rem;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+@media(max-width:730px){.guide .card,.policy-list .card{grid-column:span 12}.bar{justify-content:flex-start}.top .brand{width:100%}}
+@media(max-width:420px){nav a{padding:.2rem .48rem}.locale{scroll-margin:150px}.hero h1{overflow-wrap:anywhere}}
+body:not(:has(.locale:target)) nav a[href="#ru"],body:has(#ru:target) nav a[href="#ru"],body:has(#uk:target) nav a[href="#uk"],body:has(#en:target) nav a[href="#en"],body:has(#es:target) nav a[href="#es"],body:has(#de:target) nav a[href="#de"],body:has(#fr:target) nav a[href="#fr"],body:has(#it:target) nav a[href="#it"]{background:var(--gold-soft);color:var(--gold);box-shadow:inset 0 0 0 1px var(--line)}
+</style></head><body><header class="top"><div class="bar"><a class="brand" href="./">Ponte</a><nav aria-label="Languages"><a href="#ru" lang="ru">Русский</a><a href="#uk" lang="uk">Українська</a><a href="#en" lang="en">English</a><a href="#es" lang="es">Español</a><a href="#de" lang="de">Deutsch</a><a href="#fr" lang="fr">Français</a><a href="#it" lang="it">Italiano</a></nav></div></header><main>
+<section class="locale" id="ru" lang="ru">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Условия использования и сведения об озвучке</h1><p>К приложению применяется стандартное лицензионное соглашение App Store от Apple.</p><div class="hero-links"><a class="primary" href="./#ru">Поддержка</a><a href="mailto:solano@tuta.io">Связь</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>Озвучка синтезирована заранее голосом Isabella Dragon HD (Microsoft Azure Speech, платный уровень Standard S0).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Связь</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#ru">Поддержка</a><a href="privacy.html#ru">Политика конфиденциальности</a><a href="terms.html#ru">Условия использования и сведения об озвучке</a></div></footer>
+</section>
+<section class="locale" id="uk" lang="uk">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Умови використання й відомості про озвучення</h1><p>До застосунку застосовується стандартна ліцензійна угода App Store від Apple.</p><div class="hero-links"><a class="primary" href="./#uk">Підтримка</a><a href="mailto:solano@tuta.io">Зв’язок</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>Озвучення синтезовано заздалегідь голосом Isabella Dragon HD (Microsoft Azure Speech, платний рівень Standard S0).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Зв’язок</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#uk">Підтримка</a><a href="privacy.html#uk">Політика конфіденційності</a><a href="terms.html#uk">Умови використання й відомості про озвучення</a></div></footer>
+</section>
+<section class="locale" id="en" lang="en">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Terms and narration credits</h1><p>The app is subject to Apple’s standard App Store End User License Agreement.</p><div class="hero-links"><a class="primary" href="./#en">Support</a><a href="mailto:solano@tuta.io">Contact</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>Narration was synthesized in advance with Isabella Dragon HD (Microsoft Azure Speech, paid Standard S0 tier).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Contact</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#en">Support</a><a href="privacy.html#en">Privacy Policy</a><a href="terms.html#en">Terms and narration credits</a></div></footer>
+</section>
+<section class="locale" id="es" lang="es">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Condiciones y créditos de narración</h1><p>La aplicación se rige por el contrato de licencia estándar del App Store de Apple.</p><div class="hero-links"><a class="primary" href="./#es">Ayuda</a><a href="mailto:solano@tuta.io">Contacto</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>La narración se generó previamente con la voz Isabella Dragon HD (Microsoft Azure Speech, nivel de pago Standard S0).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Contacto</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#es">Ayuda</a><a href="privacy.html#es">Política de privacidad</a><a href="terms.html#es">Condiciones y créditos de narración</a></div></footer>
+</section>
+<section class="locale" id="de" lang="de">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Nutzungsbedingungen und Sprecherhinweis</h1><p>Für die App gilt die Standard-Endbenutzerlizenzvereinbarung von Apple für den App Store.</p><div class="hero-links"><a class="primary" href="./#de">Support</a><a href="mailto:solano@tuta.io">Kontakt</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>Die Aufnahmen wurden vorab mit der Stimme Isabella Dragon HD synthetisiert (Microsoft Azure Speech, kostenpflichtiger Tarif Standard S0).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Kontakt</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#de">Support</a><a href="privacy.html#de">Datenschutzerklärung</a><a href="terms.html#de">Nutzungsbedingungen und Sprecherhinweis</a></div></footer>
+</section>
+<section class="locale" id="fr" lang="fr">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Conditions d’utilisation et crédits de narration</h1><p>L’application est soumise au contrat de licence standard de l’App Store d’Apple.</p><div class="hero-links"><a class="primary" href="./#fr">Assistance</a><a href="mailto:solano@tuta.io">Contact</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>La narration a été synthétisée à l’avance avec la voix Isabella Dragon HD (Microsoft Azure Speech, offre payante Standard S0).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Contact</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#fr">Assistance</a><a href="privacy.html#fr">Politique de confidentialité</a><a href="terms.html#fr">Conditions d’utilisation et crédits de narration</a></div></footer>
+</section>
+<section class="locale" id="it" lang="it">
+<header class="hero"><p class="eyebrow">Ponte</p><h1>Condizioni d’uso e crediti della voce</h1><p>L’app è soggetta al contratto standard di licenza con l’utente finale dell’App Store di Apple.</p><div class="hero-links"><a class="primary" href="./#it">Assistenza</a><a href="mailto:solano@tuta.io">Contatti</a></div></header>
+<div class="detail"><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple · Standard EULA</a></p><p>La narrazione è stata sintetizzata in anticipo con la voce Isabella Dragon HD (Microsoft Azure Speech, piano a pagamento Standard S0).</p><p><code>it-IT-Isabella:DragonHDLatestNeural</code></p><p><a href="https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all">Microsoft Azure · Product Terms</a></p></div>
+<footer class="contact"><h2 style="font-size:1.45rem">Contatti</h2><a class="link" href="mailto:solano@tuta.io">solano@tuta.io</a><div class="legal"><a href="./#it">Assistenza</a><a href="privacy.html#it">Informativa sulla privacy</a><a href="terms.html#it">Condizioni d’uso e crediti della voce</a></div></footer>
+</section>
+</main></body></html>
